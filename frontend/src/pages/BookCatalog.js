@@ -18,7 +18,7 @@ const BookCatalog = () => {
   // full 60-book catalog (id, title, author, price)
   const books = useMemo(
     () => [
-      { id: 1, title: "The Great Gatsby", author: "F. Scott Fitzgerald", price: "₹499" },
+      { id: 1, title: "titus", author: "titus", price: "₹499" },
       { id: 2, title: "To Kill a Mockingbird", author: "Harper Lee", price: "₹399" },
       { id: 3, title: "1984", author: "George Orwell", price: "₹599" },
       { id: 4, title: "Pride and Prejudice", author: "Jane Austen", price: "₹350" },
